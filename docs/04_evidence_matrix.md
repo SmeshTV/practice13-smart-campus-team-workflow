@@ -40,7 +40,9 @@ Links: [Issue #1](https://github.com/SmeshTV/practice13-smart-campus-team-workfl
 The pull request is open and unmerged. GitHub reports `mergeable: MERGEABLE` with an empty review decision,
 which is the honest state, not a passing gate. The merge is deliberately withheld because the brief requires a
 human approval and forbids self-approval. Both reviewers are named, both read the diff and both left a
-comment in the thread, but neither pressed Approve, so the gate is still not satisfied.
+comment in the thread, but neither pressed Approve, so the gate is still not satisfied. GitHub hides that
+control from users without write access, so both reviewers were invited as collaborators with write
+permission on 2026-12-02, and the invitations are still waiting to be accepted.
 
 No test was invented for a step that was not run. The manual user test with a second person is still outstanding: the reviewers read the diff, they were not asked to click through the running page as users. The background-agent task in `docs/03_background_agent_plan.md` is a design, not a
 transcript, and no paid agent product was used. The DOM observations come from a local bundle served on
