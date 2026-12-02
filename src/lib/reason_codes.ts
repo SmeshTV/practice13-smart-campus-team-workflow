@@ -24,6 +24,18 @@ export const REASON_TEXT: Record<ReasonCode, string> = {
   E_OVERLAP: 'Overlaps an existing booking in this room.',
 };
 
+// Issue #1: the over-cap sentence has to name the request, not only the rule. One builder, used by both
+// paths that show text (validation.ts and availability.ts), so the two cannot drift apart again. The
+// decision, the code and the precedence order below are untouched; only the wording changes.
+export function durationTooLongMessage(duration: number, limit: number): string {
+  const over = duration - limit;
+  const plural = (n: number) => `${n} minute${n === 1 ? '' : 's'}`;
+  return (
+    `Booking cannot be longer than ${plural(limit)}. ` +
+    `You asked for ${plural(duration)}, so shorten it by at least ${plural(over)}.`
+  );
+}
+
 // Fixed order, so the code-based and the low-code answer for the same row cannot diverge.
 export const REASON_PRECEDENCE: ReasonCode[] = [
   'E_BAD_FORMAT',

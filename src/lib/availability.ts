@@ -1,5 +1,6 @@
 import type { Room, Booking, Interval, CheckResult } from './types';
 import { MINUTES_PER_DAY, MAX_BOOKING_MINUTES } from './types';
+import { durationTooLongMessage } from './reason_codes';
 
 // AC numbering, Lesson #12: AC3 is the overlap rule and AC4 is the blocked-room rule, as printed on the
 // practice slide and written into docs/01_contract.md. Practices #09 and #10 labelled them the other way
@@ -51,7 +52,9 @@ export function checkAvailability(
 
   // AC2: booking longer than 120 minutes
   if (candidate.end - candidate.start > MAX_BOOKING_MINUTES) {
-    reasons.push('Booking cannot be longer than 120 minutes.');
+    // Issue #1: the same sentence the Decision path builds, so the reason list and the verdict line
+    // under it cannot show the student two different wordings of one refusal.
+    reasons.push(durationTooLongMessage(candidate.end - candidate.start, MAX_BOOKING_MINUTES));
   }
 
   // AC4: room blocked
