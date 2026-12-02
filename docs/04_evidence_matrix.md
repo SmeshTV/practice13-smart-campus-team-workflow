@@ -3,7 +3,7 @@
 Repository `SmeshTV/practice13-smart-campus-team-workflow`, public, created 2 December 2026.
 
 Baseline commit `3d52f9e41eb5bb6afdd931e276e80e8ca56f1165`, 27 tracked files, no `node_modules`, no build
-output, no env file tracked. Final commit on the reviewed branch `edea9eba63542c48966fb99b8e154e05b735660f`.
+output, no env file tracked. Final commit on the reviewed branch `edea9eba63542c48966fb99b8e154e05b735660f`. Merge commit on `main` `9a2950f211bbedadcb8cbb4808032e13975a9489`, merged by @karimova-a on 2026-12-02 at 17:29:57 +0500.
 
 ## Trace chain the brief asks for
 
@@ -30,19 +30,19 @@ Links: [Issue #1](https://github.com/SmeshTV/practice13-smart-campus-team-workfl
 | #03 | Feature branch, focused change, meaningful commit, no direct push to main | done | `fix/duration-feedback`, commit `41c622e`, 4 files, 91 added and 3 removed |
 | #04 | Baseline and final runs, durations 0, 120, 121, overlap, blocked, adjacent, data unchanged | done | `docs/01_test_table.md`, `evidence/01` to `evidence/10`, `evidence/dom_before/`, `evidence/dom_after/` |
 | #05 | Pull request with description, linked issues, before and after screenshots, review requested | done except the review request | PR #3 body, `screenshots/`, relative image links |
-| #06 | Human reviewer reads the diff, leaves at least two substantive comments, author responds, approval recorded | partly done | two comments from two people are recorded in PR #3, the author replied in the same thread, the Approve button has not been pressed by anyone yet |
+| #06 | Human reviewer reads the diff, leaves at least two substantive comments, author responds, approval recorded | done | two comments from @Nigara15 and @karimova-a at 17:16, author reply at 17:18, approvals recorded at 17:25 and 17:26, Nigara re-approved at 17:30 after the merge |
 | #07 | AI review in read-only mode from three perspectives, findings classified and verified | done | `docs/02_ai_review_log.md`, 11 findings, 2 rejected and 1 left unverified on purpose |
 | #08 | Background-agent task with boundaries, artifacts, approval and rollback | done, designed only, never executed | `docs/03_background_agent_plan.md` |
-| #09 | Resolve comments, rerun checks, merge after the gate, close issues, capture history | blocked on #06 | PR #3 is `OPEN`, `MERGEABLE`, no review decision |
+| #09 | Resolve comments, rerun checks, merge after the gate, close issues, capture history | done for PR #3 | merged by @karimova-a as commit `9a2950f` after both approvals, Issue #1 closed automatically by the merge, Issue #2 closed by hand once the tests landed on main |
 
 ## Stated plainly so nothing is counted that did not happen
 
-The pull request is open and unmerged. GitHub reports `mergeable: MERGEABLE` with an empty review decision,
-which is the honest state, not a passing gate. The merge is deliberately withheld because the brief requires a
-human approval and forbids self-approval. Both reviewers are named, both read the diff and both left a
-comment in the thread, but neither pressed Approve, so the gate is still not satisfied. GitHub hides that
-control from users without write access, so both reviewers were invited as collaborators with write
-permission on 2026-12-02, and the invitations are still waiting to be accepted.
+PR #3 is merged, and it was merged by a reviewer rather than by the author: @karimova-a pressed the merge
+button at 17:29:57 after two recorded approvals. GitHub hides the Review changes control from anyone without
+write access, which is why the approvals arrived at 17:25 instead of at 17:16, right after the comments:
+both reviewers had to accept a collaborator invitation first. Nigara submitted a further approval at 17:30,
+after the merge, which is recorded but changes nothing. PR #6, the evidence set itself, is still open with
+both reviewers requested.
 
 No test was invented for a step that was not run. The manual user test with a second person is still outstanding: the reviewers read the diff, they were not asked to click through the running page as users. The background-agent task in `docs/03_background_agent_plan.md` is a design, not a
 transcript, and no paid agent product was used. The DOM observations come from a local bundle served on
