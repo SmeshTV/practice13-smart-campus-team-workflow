@@ -1,0 +1,17 @@
+
+> smart-campus-room-availability@0.0.0 test
+> vitest run
+
+
+ RUN  v2.1.9 <worktree>
+
+ ✓ src/lib/duration_feedback.test.ts (8 tests) 4ms
+ ✓ src/lib/practice12_matrix.test.ts (10 tests) 4ms
+ ✓ src/lib/regression.test.ts (11 tests) 6ms
+ ✓ src/lib/booking.test.ts (23 tests) 6ms
+
+ Test Files  4 passed (4)
+      Tests  52 passed (52)
+   Start at  14:37:01
+   Duration  844ms (transform 188ms, setup 0ms, collect 318ms, tests 21ms, environment 1ms, prepare 1.91s)
+

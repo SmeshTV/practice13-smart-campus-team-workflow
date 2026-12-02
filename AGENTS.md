@@ -70,3 +70,12 @@ fictional. No credentials in source or in any committed file; there is no `.env`
 Prefer pure functions and the smallest change that fixes the named problem. Use at most two design patterns
 and only after a concrete problem is shown. Do not mutate the fixtures. Keep the responsive feedback working.
 Report the changed files, the reason for each change and the test command output.
+
+## Collaboration rules added by Practice #13
+- Open an issue before changing code, and keep the issue, the branch, the commits and the pull request linked
+  by number in the commit message.
+- Branch names say what they fix: `fix/<problem>`. Never push feature work to `main`.
+- One pull request per problem. A tidy-up found on the way becomes an issue, not a second commit.
+- An agent may review a diff read-only and may not approve it. Merge requires a named human approval.
+- If a change contradicts a frozen artefact from an earlier practice, write the contradiction down and decide
+  it in the open, see `docs/05_contract_amendment.md`.

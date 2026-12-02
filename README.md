@@ -61,3 +61,19 @@ output, logs and local env files out of the repository.
 Read `AGENTS.md` first. It states the safe commands, the forbidden actions and the acceptance criteria that
 must stay true. Open an issue before changing code, work on a branch named after the issue, never push to
 `main`, and do not merge without a human approval.
+
+## Practice work #13 artefacts
+
+| Document | What it holds |
+| --- | --- |
+| `docs/01_test_table.md` | Expected against observed, every row read out of the running page |
+| `docs/02_ai_review_log.md` | Read-only agentic review, 11 findings, three perspectives, each classified and verified |
+| `docs/03_background_agent_plan.md` | The bounded background-agent task for Issue #2, designed only, never executed |
+| `docs/04_evidence_matrix.md` | Issue to branch to commit to pull request to reviewer to test result, plus what is still open |
+| `docs/05_contract_amendment.md` | The frozen Practice #12 sentence this change contradicts, and the decision about it |
+| `docs/06_reflection.md` | What the workflow caught that an edit would not have |
+| `evidence/` | Run logs and the raw DOM captures behind every observed cell |
+| `tools/` | The DevTools Protocol driver that produced them |
+
+Chain: baseline `3d52f9e` on `main`, Issues #1 and #2, branch `fix/duration-feedback`, commits `41c622e` and
+`edea9eb`, Pull request #3, open and awaiting a human review.
