@@ -1,7 +1,7 @@
 import type { Booking, Interval, Room } from './types';
 import { MINUTES_PER_DAY, MAX_BOOKING_MINUTES } from './types';
 import { formatTime, intervalsOverlap, parseTimeToMinutes } from './availability';
-import { REASON_TEXT, type ReasonCode } from './reason_codes';
+import { REASON_TEXT, durationTooLongMessage, type ReasonCode } from './reason_codes';
 
 // Practice #12, Task #03: the three layers the brief asks for are now three files.
 //   validation.ts  - this file: turns raw input into one decision (AC6 feedback, reason code)
@@ -29,7 +29,10 @@ export function classify(candidate: Interval, room: Room | undefined, bookings: 
 
   const duration = candidate.end - candidate.start;
   if (duration <= 0) return decision('E_DURATION_ZERO_OR_NEGATIVE');
-  if (duration > MAX_BOOKING_MINUTES) return decision('E_DURATION_TOO_LONG');
+  // Issue #1: same code, same place in the precedence, but the student is told the number they typed
+  // and how much to remove instead of being asked to do the subtraction.
+  if (duration > MAX_BOOKING_MINUTES)
+    return decision('E_DURATION_TOO_LONG', durationTooLongMessage(duration, MAX_BOOKING_MINUTES));
 
   if (room.blocked) return decision('E_BLOCKED');
 
