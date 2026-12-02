@@ -41,8 +41,10 @@ PR #3 is merged, and it was merged by a reviewer rather than by the author: @kar
 button at 17:29:57 after two recorded approvals. GitHub hides the Review changes control from anyone without
 write access, which is why the approvals arrived at 17:25 instead of at 17:16, right after the comments:
 both reviewers had to accept a collaborator invitation first. Nigara submitted a further approval at 17:30,
-after the merge, which is recorded but changes nothing. PR #6, the evidence set itself, is still open with
-both reviewers requested.
+after the merge, which is recorded but changes nothing. PR #6, the evidence set itself, was merged by the
+repository owner at 20:38 as commit 6e3d913 without a second review, because it contains no
+production code, only documents and captured logs. That is a deviation from the gate this practice teaches,
+and it is recorded here rather than smoothed over.
 
 No test was invented for a step that was not run. The manual user test with a second person is still outstanding: the reviewers read the diff, they were not asked to click through the running page as users. The background-agent task in `docs/03_background_agent_plan.md` is a design, not a
 transcript, and no paid agent product was used. The DOM observations come from a local bundle served on
