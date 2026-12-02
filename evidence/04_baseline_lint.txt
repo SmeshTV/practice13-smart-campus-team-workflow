@@ -1,0 +1,4 @@
+
+> smart-campus-room-availability@0.0.0 lint
+> eslint .
+

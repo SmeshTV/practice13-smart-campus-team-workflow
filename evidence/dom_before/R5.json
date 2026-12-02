@@ -1,0 +1,38 @@
+{
+  "label": "R5_before",
+  "spec": {
+    "room": "Room 102",
+    "now": "09:00",
+    "start": "10:00",
+    "end": "11:00"
+  },
+  "steps": [
+    "override enabled",
+    "now=09:00",
+    "room selected: Room 102",
+    "start=10:00",
+    "end=11:00"
+  ],
+  "clock": "09:00",
+  "verdict": "Unavailable",
+  "code": "E_BLOCKED",
+  "message": "This room is currently blocked and cannot be booked.",
+  "reasons": [
+    "This room is currently blocked and cannot be booked."
+  ],
+  "presses": [
+    {
+      "press": 1,
+      "verdict": "Unavailable",
+      "code": "E_BLOCKED",
+      "message": "This room is currently blocked and cannot be booked."
+    }
+  ],
+  "bookings_before": [],
+  "bookings_after": [],
+  "layout": {
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "horizontalOverflow": false
+  }
+}

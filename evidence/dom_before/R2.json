@@ -1,0 +1,42 @@
+{
+  "label": "R2_before",
+  "spec": {
+    "room": "Room 101",
+    "now": "09:00",
+    "start": "14:00",
+    "end": "15:00"
+  },
+  "steps": [
+    "override enabled",
+    "now=09:00",
+    "room selected: Room 101",
+    "start=14:00",
+    "end=15:00"
+  ],
+  "clock": "09:00",
+  "verdict": "Available",
+  "code": "OK",
+  "message": null,
+  "reasons": [],
+  "presses": [
+    {
+      "press": 1,
+      "verdict": "Available",
+      "code": "OK",
+      "message": null
+    }
+  ],
+  "bookings_before": [
+    "Calculus Lecture (09:00–10:00)",
+    "Physics Lab (12:00–13:00)"
+  ],
+  "bookings_after": [
+    "Calculus Lecture (09:00–10:00)",
+    "Physics Lab (12:00–13:00)"
+  ],
+  "layout": {
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "horizontalOverflow": false
+  }
+}
