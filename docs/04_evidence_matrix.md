@@ -42,8 +42,7 @@ which is the honest state, not a passing gate. The merge is deliberately withhel
 human approval and forbids self-approval. Both reviewers are named, both read the diff and both left a
 comment in the thread, but neither pressed Approve, so the gate is still not satisfied.
 
-No test was invented for a step that was not run. The manual user test with a second person is also outstanding,
-for the same reason as #06. The background-agent task in `docs/03_background_agent_plan.md` is a design, not a
+No test was invented for a step that was not run. The manual user test with a second person is still outstanding: the reviewers read the diff, they were not asked to click through the running page as users. The background-agent task in `docs/03_background_agent_plan.md` is a design, not a
 transcript, and no paid agent product was used. The DOM observations come from a local bundle served on
 127.0.0.1 by `tools/serve.cjs`; nothing is deployed for this practice.
 
