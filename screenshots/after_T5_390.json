@@ -1,0 +1,32 @@
+{
+  "scenario": "T5",
+  "probe": null,
+  "steps": [
+    "override enabled",
+    "now=09:00",
+    "room selected: Room 101",
+    "start=14:00",
+    "end=16:01",
+    "checked"
+  ],
+  "clock": "09:00",
+  "verdict": "Unavailable",
+  "code": "E_DURATION_TOO_LONG",
+  "message": "Booking cannot be longer than 120 minutes. You asked for 121 minutes, so shorten it by at least 1 minute.",
+  "reasons": [
+    "Booking cannot be longer than 120 minutes. You asked for 121 minutes, so shorten it by at least 1 minute."
+  ],
+  "bookings_before": [
+    "Calculus Lecture (09:00–10:00)",
+    "Physics Lab (12:00–13:00)"
+  ],
+  "bookings_after": [
+    "Calculus Lecture (09:00–10:00)",
+    "Physics Lab (12:00–13:00)"
+  ],
+  "layout": {
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "horizontalOverflow": false
+  }
+}
